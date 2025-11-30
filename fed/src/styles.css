@@ -1,0 +1,59 @@
+:root {
+  --green: #b8e0d2;
+  --green-dark: #95c8b8;
+  --beige: #f7f2e7;
+  --beige-dark: #e8dfd3;
+  --text: #3f3f3f;
+
+  --card-radius: 18px;
+  --card-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--beige);
+  margin: 0;
+  color: var(--text);
+}
+
+.card {
+  background: var(--green);
+  padding: 20px;
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  margin: 15px 0;
+}
+
+.button {
+  background: var(--green-dark);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background: var(--green);
+}
+
+input, select {
+  padding: 12px;
+  width: 100%;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid var(--green-dark);
+}
+
+.container {
+  padding: 28px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
